@@ -23,7 +23,7 @@ router_mac = str(get_mac_address(router_ip))
 
 try:
     while True:
-        spoofer(router_ip, target_ip, router_mac, target_mac):
+        spoofer(router_ip, target_ip, router_mac, target_mac)
         time.sleep(2)
 except KeyboardInterrupt :
     print("Closing the ARP Spoofer")
